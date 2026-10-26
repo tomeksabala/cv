@@ -1,117 +1,49 @@
-<h1 align="center">
-  <a href="https://github.com/posquit0/Awesome-CV" title="AwesomeCV Documentation">
-    <img alt="AwesomeCV" src="https://github.com/posquit0/Awesome-CV/raw/master/icon.png" width="200px" height="200px" />
-  </a>
-  <br />
-  Awesome CV
-</h1>
+# Tomasz Sabała: CV presets
 
-<p align="center">
-  LaTeX template for your outstanding job application
-</p>
+LaTeX CV built on [Awesome CV](https://github.com/posquit0/Awesome-CV) (CC BY-SA 4.0), using a tweaked class (`awesome-cv-manager.cls`). Build with XeLaTeX.
 
-<div align="center">
-  <a href="https://www.paypal.me/posquit0">
-    <img alt="Donate" src="https://img.shields.io/badge/Donate-PayPal-blue.svg" />
-  </a>
-  <a href="https://circleci.com/gh/posquit0/Awesome-CV">
-    <img alt="CircleCI" src="https://circleci.com/gh/posquit0/Awesome-CV.svg?style=shield" />
-  </a>
-  <a href="https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf">
-    <img alt="Example Resume" src="https://img.shields.io/badge/resume-pdf-green.svg" />
-  </a>
-  <a href="https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/cv.pdf">
-    <img alt="Example CV" src="https://img.shields.io/badge/cv-pdf-green.svg" />
-  </a>
-  <a href="https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf">
-    <img alt="Example Coverletter" src="https://img.shields.io/badge/coverletter-pdf-green.svg" />
-  </a>
-</div>
+Every preset has the same leadership core: the summary opens with leadership, and the first Pega bullets cover the team, people growth and the people cycle. The second wing changes the headline, the rest of the summary, the remaining bullets and the skills.
 
-<br />
+| Preset | Headline | Use for |
+|---|---|---|
+| `em-core` | Engineering Manager · Data & Platform · Python | People- and process-focused EM roles (default EM) |
+| `em-platform` | Engineering Manager · Platform & DevOps · Python | Platform, infrastructure, DevOps and reliability teams |
+| `em-techlead` | Engineering Manager · Tech Lead · Python | Hands-on team lead / tech lead roles in Python software teams |
+| `sm-data` | Senior Manager · Data & AI · Data Engineering | Head of Data, data platform manager, DS/DE manager |
+| `sm-data-techlead` | Senior Manager · Data Engineering Tech Lead · Databricks | Hands-on data engineering lead roles, especially Databricks |
+| `sm-consulting` | Senior Manager · Data & AI Delivery · Client Engagement | Consulting, engagement lead, delivery lead, solution roles |
+| `sm-data-original` | Senior Manager · Data & AI · Data Engineering | The original cv_manager, kept verbatim for now (older wording) |
 
-## What is Awesome CV?
+## Build
 
-**Awesome CV** is LaTeX template for a **CV(Curriculum Vitae)**, **Résumé** or **Cover Letter** inspired by [Fancy CV](https://www.sharelatex.com/templates/cv-or-resume/fancy-cv). It is easy to customize your own template, especially since it is really written by a clean, semantic markup.
-
-
-## Donate
-
-Please help keep this project alive! Donations are welcome and will go towards further development of this project.
-
-    PayPal: paypal.me/posquit0
-    BTC: 1Je3DxJVM2a9nTVPNo55SfQwpmxA6N2KKb
-    BCH: 1Mg1wG7PwHGrHYSWS67TsGSjo5GHEVbF16
-    ETH: 0x77ED9B4659F80205E9B9C9FB1E26EDB9904AFCC7
-    QTUM: QZT7D6m3QtTTqp7s4ZWAwLtGDsoHMMaM8E
-
-*Thank you for your support!*
-
-## Preview
-
-#### Résumé
-
-You can see [PDF](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf)
-
-| Page. 1 | Page. 2 |
-|:---:|:---:|
-| [![Résumé](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume-0.png)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf)  | [![Résumé](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume-1.png)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/resume.pdf) |
-
-#### Cover Letter
-
-You can see [PDF](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf)
-
-| Without Sections | With Sections |
-|:---:|:---:|
-| [![Cover Letter(Traditional)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter-0.png)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf)  | [![Cover Letter(Awesome)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter-1.png)](https://raw.githubusercontent.com/posquit0/Awesome-CV/master/examples/coverletter.pdf) |
-
-
-## Quick Start
-
-* [**Edit Résumé on OverLeaf.com**](https://www.overleaf.com/latex/templates/awesome-cv/tvmzpvdjfqxp)
-* [**Edit Cover Letter on OverLeaf.com**](https://www.overleaf.com/latex/templates/awesome-cv-cover-letter/pfzzjspkthbk)
-
-**_Note:_ Above services do not guarantee up-to-date source code of Awesome CV**
-
-
-## How to Use
-
-#### Requirements
-
-A full TeX distribution is assumed.  [Various distributions for different operating systems (Windows, Mac, \*nix) are available](http://tex.stackexchange.com/q/55437) but TeX Live is recommended.
-You can [install TeX from upstream](http://tex.stackexchange.com/q/1092) (recommended; most up-to-date) or use `sudo apt-get install texlive-full` if you really want that.  (It's generally a few years behind.)
-
-#### Usage
-
-At a command prompt, run
-
-```bash
-$ xelatex {your-cv}.tex
+```
+bash build.sh em-core       # one preset → build/pdf/em-core.pdf
+bash build.sh               # every preset
 ```
 
-This should result in the creation of ``{your-cv}.pdf``
+## Layout
 
+```
+main.tex                    the only template (header, contact details, section order)
+blocks/entries.tex          job headers for Pega and Fjelltopp (titles, dates, location)
+blocks/pega.tex             Pega bullet bank: one macro per bullet
+blocks/fjelltopp.tex        Fjelltopp bullet bank: one macro per bullet
+blocks/earlier.tex          UNICEF + Pega 2014 (shared by every preset)
+blocks/education.tex        education (shared)
+presets/<name>/preset.tex   headline + which bullets, in which order
+presets/<name>/summary.tex
+presets/<name>/skills.tex
+awesome-cv-manager.cls      document class
+fonts/, sabala_cv_small.png fonts and photo
+```
 
-## Credit
+## Rules baked into the bullet bank
 
-[**LaTeX**](http://www.latex-project.org) is a fantastic typesetting program that a lot of people use these days, especially the math and computer science people in academia.
+- Pega in the past tense; dates "Jun. 2025 - Present"; team "up to 7".
+- Fjelltopp team of 5; "10+ projects"; UNAIDS ADR "40+ countries".
+- Bold sparingly: the two numbers in the summary, team size, and one key phrase per entry at most.
+- Only claims from `job_hunting/claims-and-gaps.md`.
 
-[**LaTeX FontAwesome**](https://github.com/furl/latex-fontawesome) is bindings for FontAwesome icons to be used in XeLaTeX.
+## Tailoring for one application
 
-[**Roboto**](https://github.com/google/roboto) is the default font on Android and ChromeOS, and the recommended font for Google’s visual language, Material Design.
-
-[**Source Sans Pro**](https://github.com/adobe-fonts/source-sans-pro) is a set of OpenType fonts that have been designed to work well in user interface (UI) environments.
-
-
-## Contact
-
-You are free to take my `.tex` file and modify it to create your own resume. Please don't use my resume for anything else without my permission, though!
-
-If you have any questions, feel free to join me at [`#posquit0` on Freenode](irc://irc.freenode.net/posquit0) and ask away. Click [here](https://kiwiirc.com/client/irc.freenode.net/posquit0) to connect.
-
-Good luck!
-
-
-## See Also
-
-* [Awesome Identity](https://github.com/posquit0/hugo-awesome-identity) - A single-page Hugo theme to introduce yourself.
+Prefer swapping bullets in the preset. If a role really needs its own text, copy the preset folder to `presets/<company>/` and edit it; `bash build.sh <company>` builds it. Fix shared wording in `blocks/`, so every preset picks it up.

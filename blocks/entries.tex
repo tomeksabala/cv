@@ -1,0 +1,28 @@
+%-------------------------------------------------------------------------------
+%	ENTRY WRAPPERS
+%	The job header lives here once; presets only choose the bullets.
+%-------------------------------------------------------------------------------
+
+% \pegaentry{<bullets>}
+\newcommand{\pegaentry}[1]{%
+  \cventry
+    {Senior Manager, Data Science \& Engineering}
+    {Pegasystems}
+    {Kraków, Poland (Remote)}
+    {Jun. 2025 - Present}
+    {\begin{cvitems}#1\end{cvitems}}%
+}
+
+% Organization label; a preset may \renewcommand it,
+% e.g. "Fjelltopp (software consultancy)" for consulting roles.
+\newcommand{\fjelltopporg}{Fjelltopp}
+
+% \fjelltoppentry{<bullets>}
+\newcommand{\fjelltoppentry}[1]{%
+  \cventry
+    {Co-founder \& Chief Technology Officer}
+    {\fjelltopporg}
+    {Remote}
+    {Oct. 2018 - Mar. 2025}
+    {\begin{cvitems}#1\end{cvitems}}%
+}
