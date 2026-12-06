@@ -10,6 +10,7 @@ Every preset has the same leadership core: the summary opens with leadership, an
 | `sm-data` | Senior Manager · Data & AI · Data Engineering | Head of Data, data platform manager, DS/DE manager |
 | `sm-data-techlead` | Senior Manager · Data Engineering Tech Lead · Databricks | Hands-on data engineering lead roles, especially Databricks |
 | `sm-consulting` | Senior Manager · Data & AI Delivery · Client Engagement | Consulting, engagement lead, delivery lead, solution roles |
+| `po-data` | Senior Manager · Data Platform & Data Products · Databricks | Data Product Owner and data platform product roles (roadmap, backlog, Lakehouse) |
 
 ## Build
 
